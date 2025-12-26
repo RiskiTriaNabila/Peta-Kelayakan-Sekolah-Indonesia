@@ -1,0 +1,1973 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d2b9617deade274ba880b930d1730ad4 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/ljagis/leaflet-measure@2.1.7/dist/leaflet-measure.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/ljagis/leaflet-measure@2.1.7/dist/leaflet-measure.min.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_d2b9617deade274ba880b930d1730ad4" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_d2b9617deade274ba880b930d1730ad4 = L.map(
+                "map_d2b9617deade274ba880b930d1730ad4",
+                {
+                    center: [-2.5, 118.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_5215a101442b342a2cc78cfe00caa4aa = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_5215a101442b342a2cc78cfe00caa4aa.addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var marker_fd0cb49f969651fe9ccc2648b613ef84 = L.marker(
+                [5.5483, 95.3238],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_1589ad432e6664becd2afb4404e66098 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cea4182c011d80bd2be20b581d5b5f13 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bf7be497ce3697c3a731d8791ecc898c = $(`<div id="html_bf7be497ce3697c3a731d8791ecc898c" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. ACEH<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 3532<br>             <b>Jumlah Siswa Mengulang:</b> 1406<br>             <b>Jumlah Siswa Putus Sekolah:</b> 905<br>             <b>Jumlah Siswa:</b> 489863<br>         </div>         </div>`)[0];
+                popup_cea4182c011d80bd2be20b581d5b5f13.setContent(html_bf7be497ce3697c3a731d8791ecc898c);
+            
+        
+
+        marker_fd0cb49f969651fe9ccc2648b613ef84.bindPopup(popup_cea4182c011d80bd2be20b581d5b5f13)
+        ;
+
+        
+    
+    
+            marker_fd0cb49f969651fe9ccc2648b613ef84.bindTooltip(
+                `<div>
+                     PROV. ACEH
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fd0cb49f969651fe9ccc2648b613ef84.setIcon(icon_1589ad432e6664becd2afb4404e66098);
+            
+    
+            var marker_2c0c7b21e4b990846f8be4b64daa669b = L.marker(
+                [3.5852, 98.6756],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_2c0bf0e85021848503f269169934e4f2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_93a204c6497aed010ea711af0ddf30c2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_de43a14c3120e96e1e670d9c52715823 = $(`<div id="html_de43a14c3120e96e1e670d9c52715823" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. SUMATERA UTARA<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 9751<br>             <b>Jumlah Siswa Mengulang:</b> 4896<br>             <b>Jumlah Siswa Putus Sekolah:</b> 4390<br>             <b>Jumlah Siswa:</b> 1524481<br>         </div>         </div>`)[0];
+                popup_93a204c6497aed010ea711af0ddf30c2.setContent(html_de43a14c3120e96e1e670d9c52715823);
+            
+        
+
+        marker_2c0c7b21e4b990846f8be4b64daa669b.bindPopup(popup_93a204c6497aed010ea711af0ddf30c2)
+        ;
+
+        
+    
+    
+            marker_2c0c7b21e4b990846f8be4b64daa669b.bindTooltip(
+                `<div>
+                     PROV. SUMATERA UTARA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2c0c7b21e4b990846f8be4b64daa669b.setIcon(icon_2c0bf0e85021848503f269169934e4f2);
+            
+    
+            var marker_cd8152b39c15f0ff1f8227812d2c3847 = L.marker(
+                [-0.9471, 100.4172],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_e930c3538747fc6e85827fba4109b4b3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_681d043f9679c79e3715162d8535d767 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6e3edb7e312de839b91e667ac929e6f = $(`<div id="html_f6e3edb7e312de839b91e667ac929e6f" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. SUMATERA BARAT<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 4206<br>             <b>Jumlah Siswa Mengulang:</b> 4643<br>             <b>Jumlah Siswa Putus Sekolah:</b> 858<br>             <b>Jumlah Siswa:</b> 592365<br>         </div>         </div>`)[0];
+                popup_681d043f9679c79e3715162d8535d767.setContent(html_f6e3edb7e312de839b91e667ac929e6f);
+            
+        
+
+        marker_cd8152b39c15f0ff1f8227812d2c3847.bindPopup(popup_681d043f9679c79e3715162d8535d767)
+        ;
+
+        
+    
+    
+            marker_cd8152b39c15f0ff1f8227812d2c3847.bindTooltip(
+                `<div>
+                     PROV. SUMATERA BARAT
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cd8152b39c15f0ff1f8227812d2c3847.setIcon(icon_e930c3538747fc6e85827fba4109b4b3);
+            
+    
+            var marker_f0086f275fbd272a37f19d492f06964f = L.marker(
+                [0.5071, 101.4478],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_f7579b9f9b3ce644fc2a8eb11f6f280d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e423dd1ee2ebe17d2050237d23cc037e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db54f9384d1fa0adb8c2e79e12ca776d = $(`<div id="html_db54f9384d1fa0adb8c2e79e12ca776d" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. RIAU<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 3815<br>             <b>Jumlah Siswa Mengulang:</b> 4446<br>             <b>Jumlah Siswa Putus Sekolah:</b> 1388<br>             <b>Jumlah Siswa:</b> 776574<br>         </div>         </div>`)[0];
+                popup_e423dd1ee2ebe17d2050237d23cc037e.setContent(html_db54f9384d1fa0adb8c2e79e12ca776d);
+            
+        
+
+        marker_f0086f275fbd272a37f19d492f06964f.bindPopup(popup_e423dd1ee2ebe17d2050237d23cc037e)
+        ;
+
+        
+    
+    
+            marker_f0086f275fbd272a37f19d492f06964f.bindTooltip(
+                `<div>
+                     PROV. RIAU
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f0086f275fbd272a37f19d492f06964f.setIcon(icon_f7579b9f9b3ce644fc2a8eb11f6f280d);
+            
+    
+            var marker_41a2113cae99d823a5aa481f1137ad4d = L.marker(
+                [-1.6101, 103.6131],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_671661fdc5db9ad8b127d94af96411a8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c750b657274da7ee5936f51e5107a01e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7835b49b8aa598ad02929abb79f1bf30 = $(`<div id="html_7835b49b8aa598ad02929abb79f1bf30" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. JAMBI<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 2464<br>             <b>Jumlah Siswa Mengulang:</b> 2006<br>             <b>Jumlah Siswa Putus Sekolah:</b> 835<br>             <b>Jumlah Siswa:</b> 368620<br>         </div>         </div>`)[0];
+                popup_c750b657274da7ee5936f51e5107a01e.setContent(html_7835b49b8aa598ad02929abb79f1bf30);
+            
+        
+
+        marker_41a2113cae99d823a5aa481f1137ad4d.bindPopup(popup_c750b657274da7ee5936f51e5107a01e)
+        ;
+
+        
+    
+    
+            marker_41a2113cae99d823a5aa481f1137ad4d.bindTooltip(
+                `<div>
+                     PROV. JAMBI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_41a2113cae99d823a5aa481f1137ad4d.setIcon(icon_671661fdc5db9ad8b127d94af96411a8);
+            
+    
+            var marker_d724d3822b712c1fca5217880cb5e9f7 = L.marker(
+                [-2.9761, 104.7754],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_5478a2aca1e331903095144ec10ef3b1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_53bd7001a26381dc09230d5609974442 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31e2f99d810662e570d60fe866aee6c6 = $(`<div id="html_31e2f99d810662e570d60fe866aee6c6" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. SUMATERA SELATAN<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 4719<br>             <b>Jumlah Siswa Mengulang:</b> 6469<br>             <b>Jumlah Siswa Putus Sekolah:</b> 1976<br>             <b>Jumlah Siswa:</b> 882011<br>         </div>         </div>`)[0];
+                popup_53bd7001a26381dc09230d5609974442.setContent(html_31e2f99d810662e570d60fe866aee6c6);
+            
+        
+
+        marker_d724d3822b712c1fca5217880cb5e9f7.bindPopup(popup_53bd7001a26381dc09230d5609974442)
+        ;
+
+        
+    
+    
+            marker_d724d3822b712c1fca5217880cb5e9f7.bindTooltip(
+                `<div>
+                     PROV. SUMATERA SELATAN
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d724d3822b712c1fca5217880cb5e9f7.setIcon(icon_5478a2aca1e331903095144ec10ef3b1);
+            
+    
+            var marker_715c1c3e9d8b205ef2482c7a600bc0b9 = L.marker(
+                [-3.7928, 102.2608],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_4eef6dfa4fa50656f56fa9c35dc8e3fb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_062e14894a8e9b5eec1698dcb428d128 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c2a18baef1d66c3bea97a0cd16d97669 = $(`<div id="html_c2a18baef1d66c3bea97a0cd16d97669" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. BENGKULU<br>             <b>Kelayakan Pendidikan:</b> <span style="color:orange;">Sedang</span><br><br>             <b>Jumlah Sekolah:</b> 1407<br>             <b>Jumlah Siswa Mengulang:</b> 1313<br>             <b>Jumlah Siswa Putus Sekolah:</b> 390<br>             <b>Jumlah Siswa:</b> 194870<br>         </div>         </div>`)[0];
+                popup_062e14894a8e9b5eec1698dcb428d128.setContent(html_c2a18baef1d66c3bea97a0cd16d97669);
+            
+        
+
+        marker_715c1c3e9d8b205ef2482c7a600bc0b9.bindPopup(popup_062e14894a8e9b5eec1698dcb428d128)
+        ;
+
+        
+    
+    
+            marker_715c1c3e9d8b205ef2482c7a600bc0b9.bindTooltip(
+                `<div>
+                     PROV. BENGKULU
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_715c1c3e9d8b205ef2482c7a600bc0b9.setIcon(icon_4eef6dfa4fa50656f56fa9c35dc8e3fb);
+            
+    
+            var marker_81e4f2669574afe5467993704b886e5d = L.marker(
+                [-5.4297, 105.262],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_c96e33d929d80afba08cbb2c7e0e55d2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e2158222b8ee85700e97fb670f718b1f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_23a7d33bbd5c916561c0bd5a09eecc18 = $(`<div id="html_23a7d33bbd5c916561c0bd5a09eecc18" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. LAMPUNG<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 4726<br>             <b>Jumlah Siswa Mengulang:</b> 2412<br>             <b>Jumlah Siswa Putus Sekolah:</b> 833<br>             <b>Jumlah Siswa:</b> 798892<br>         </div>         </div>`)[0];
+                popup_e2158222b8ee85700e97fb670f718b1f.setContent(html_23a7d33bbd5c916561c0bd5a09eecc18);
+            
+        
+
+        marker_81e4f2669574afe5467993704b886e5d.bindPopup(popup_e2158222b8ee85700e97fb670f718b1f)
+        ;
+
+        
+    
+    
+            marker_81e4f2669574afe5467993704b886e5d.bindTooltip(
+                `<div>
+                     PROV. LAMPUNG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_81e4f2669574afe5467993704b886e5d.setIcon(icon_c96e33d929d80afba08cbb2c7e0e55d2);
+            
+    
+            var marker_a81f8bbe3c653225c573adc06e8a4ec2 = L.marker(
+                [-2.7411, 106.4406],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_2f143b97059d7a4a7c54a7a9e17664e4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0a5fa3103f296ea2d3aed37814f2e597 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0779d7239b1a0d82a7991ffbaf9ea8fb = $(`<div id="html_0779d7239b1a0d82a7991ffbaf9ea8fb" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. KEPULAUAN BANGKA BELITUNG<br>             <b>Kelayakan Pendidikan:</b> <span style="color:orange;">Sedang</span><br><br>             <b>Jumlah Sekolah:</b> 833<br>             <b>Jumlah Siswa Mengulang:</b> 1202<br>             <b>Jumlah Siswa Putus Sekolah:</b> 332<br>             <b>Jumlah Siswa:</b> 161703<br>         </div>         </div>`)[0];
+                popup_0a5fa3103f296ea2d3aed37814f2e597.setContent(html_0779d7239b1a0d82a7991ffbaf9ea8fb);
+            
+        
+
+        marker_a81f8bbe3c653225c573adc06e8a4ec2.bindPopup(popup_0a5fa3103f296ea2d3aed37814f2e597)
+        ;
+
+        
+    
+    
+            marker_a81f8bbe3c653225c573adc06e8a4ec2.bindTooltip(
+                `<div>
+                     PROV. KEPULAUAN BANGKA BELITUNG
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a81f8bbe3c653225c573adc06e8a4ec2.setIcon(icon_2f143b97059d7a4a7c54a7a9e17664e4);
+            
+    
+            var marker_cd0457f2bd85f68fbc9393f8cda09ac5 = L.marker(
+                [0.9186, 104.455],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_ecea9e7b2dc9aa0e7005f0ad0effc635 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c71bb2efc229447ed3bf3d6e48854aea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ed2bbf0a6f6ce8e387f26f1ced26b59b = $(`<div id="html_ed2bbf0a6f6ce8e387f26f1ced26b59b" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. KEPULAUAN RIAU<br>             <b>Kelayakan Pendidikan:</b> <span style="color:orange;">Sedang</span><br><br>             <b>Jumlah Sekolah:</b> 982<br>             <b>Jumlah Siswa Mengulang:</b> 651<br>             <b>Jumlah Siswa Putus Sekolah:</b> 385<br>             <b>Jumlah Siswa:</b> 227249<br>         </div>         </div>`)[0];
+                popup_c71bb2efc229447ed3bf3d6e48854aea.setContent(html_ed2bbf0a6f6ce8e387f26f1ced26b59b);
+            
+        
+
+        marker_cd0457f2bd85f68fbc9393f8cda09ac5.bindPopup(popup_c71bb2efc229447ed3bf3d6e48854aea)
+        ;
+
+        
+    
+    
+            marker_cd0457f2bd85f68fbc9393f8cda09ac5.bindTooltip(
+                `<div>
+                     PROV. KEPULAUAN RIAU
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cd0457f2bd85f68fbc9393f8cda09ac5.setIcon(icon_ecea9e7b2dc9aa0e7005f0ad0effc635);
+            
+    
+            var marker_ad8162ff9f2cfb97e0b53e71156f2c9f = L.marker(
+                [-6.2088, 106.8456],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_667acccdcd3134de55ae90c881007233 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bb474a29fd6ec9969cf015f8a1048e15 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ebb3d472e8a4bd9996cbaf7b8124bb9e = $(`<div id="html_ebb3d472e8a4bd9996cbaf7b8124bb9e" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. D.K.I. JAKARTA<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 2224<br>             <b>Jumlah Siswa Mengulang:</b> 1202<br>             <b>Jumlah Siswa Putus Sekolah:</b> 869<br>             <b>Jumlah Siswa:</b> 756455<br>         </div>         </div>`)[0];
+                popup_bb474a29fd6ec9969cf015f8a1048e15.setContent(html_ebb3d472e8a4bd9996cbaf7b8124bb9e);
+            
+        
+
+        marker_ad8162ff9f2cfb97e0b53e71156f2c9f.bindPopup(popup_bb474a29fd6ec9969cf015f8a1048e15)
+        ;
+
+        
+    
+    
+            marker_ad8162ff9f2cfb97e0b53e71156f2c9f.bindTooltip(
+                `<div>
+                     PROV. D.K.I. JAKARTA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ad8162ff9f2cfb97e0b53e71156f2c9f.setIcon(icon_667acccdcd3134de55ae90c881007233);
+            
+    
+            var marker_17c3fa0d7e635230e4d6e90a76e1fc4f = L.marker(
+                [-6.9175, 107.6191],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_1c609c9900ab298ea33c4c2e8fcb2b38 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_688086fd577307fe4e93d64b30c17ec7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_304f22f2f6292b8102e00915509343cf = $(`<div id="html_304f22f2f6292b8102e00915509343cf" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. JAWA BARAT<br>             <b>Kelayakan Pendidikan:</b> <span style="color:red;">Buruk</span><br><br>             <b>Jumlah Sekolah:</b> 19553<br>             <b>Jumlah Siswa Mengulang:</b> 4778<br>             <b>Jumlah Siswa Putus Sekolah:</b> 5675<br>             <b>Jumlah Siswa:</b> 4487262<br>         </div>         </div>`)[0];
+                popup_688086fd577307fe4e93d64b30c17ec7.setContent(html_304f22f2f6292b8102e00915509343cf);
+            
+        
+
+        marker_17c3fa0d7e635230e4d6e90a76e1fc4f.bindPopup(popup_688086fd577307fe4e93d64b30c17ec7)
+        ;
+
+        
+    
+    
+            marker_17c3fa0d7e635230e4d6e90a76e1fc4f.bindTooltip(
+                `<div>
+                     PROV. JAWA BARAT
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_17c3fa0d7e635230e4d6e90a76e1fc4f.setIcon(icon_1c609c9900ab298ea33c4c2e8fcb2b38);
+            
+    
+            var marker_6933fc4dbc2f4ef1061d17a201425dc7 = L.marker(
+                [-6.9667, 110.4167],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_e72a8e22628819c1149e8d089d1275c3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_73ed604bcb76a45335d75be859248eb4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_744e90eaf685f88e25dc985f43d4c950 = $(`<div id="html_744e90eaf685f88e25dc985f43d4c950" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. JAWA TENGAH<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 18618<br>             <b>Jumlah Siswa Mengulang:</b> 6909<br>             <b>Jumlah Siswa Putus Sekolah:</b> 2399<br>             <b>Jumlah Siswa:</b> 2595050<br>         </div>         </div>`)[0];
+                popup_73ed604bcb76a45335d75be859248eb4.setContent(html_744e90eaf685f88e25dc985f43d4c950);
+            
+        
+
+        marker_6933fc4dbc2f4ef1061d17a201425dc7.bindPopup(popup_73ed604bcb76a45335d75be859248eb4)
+        ;
+
+        
+    
+    
+            marker_6933fc4dbc2f4ef1061d17a201425dc7.bindTooltip(
+                `<div>
+                     PROV. JAWA TENGAH
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6933fc4dbc2f4ef1061d17a201425dc7.setIcon(icon_e72a8e22628819c1149e8d089d1275c3);
+            
+    
+            var marker_e0372c3f848d1a48fd7617d7a9c50eb0 = L.marker(
+                [-7.7956, 110.3695],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_c32209dc00fff959b237d6a15b367355 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_34f0c9d6f53a3bcf56071a4723352411 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_48f8858e0b5525a96072407469c37e7d = $(`<div id="html_48f8858e0b5525a96072407469c37e7d" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. D.I. YOGYAKARTA<br>             <b>Kelayakan Pendidikan:</b> <span style="color:orange;">Sedang</span><br><br>             <b>Jumlah Sekolah:</b> 1846<br>             <b>Jumlah Siswa Mengulang:</b> 357<br>             <b>Jumlah Siswa Putus Sekolah:</b> 75<br>             <b>Jumlah Siswa:</b> 270610<br>         </div>         </div>`)[0];
+                popup_34f0c9d6f53a3bcf56071a4723352411.setContent(html_48f8858e0b5525a96072407469c37e7d);
+            
+        
+
+        marker_e0372c3f848d1a48fd7617d7a9c50eb0.bindPopup(popup_34f0c9d6f53a3bcf56071a4723352411)
+        ;
+
+        
+    
+    
+            marker_e0372c3f848d1a48fd7617d7a9c50eb0.bindTooltip(
+                `<div>
+                     PROV. D.I. YOGYAKARTA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e0372c3f848d1a48fd7617d7a9c50eb0.setIcon(icon_c32209dc00fff959b237d6a15b367355);
+            
+    
+            var marker_b15855fb246aed50fe868a22cb9b6fd5 = L.marker(
+                [-7.2504, 112.7688],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_fe47d43305ad7adbff845e7b79c1b137 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_75d18b598fb44f14353ac60eb82fc8f7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d697e1d32146fedb22b53b0cd7773833 = $(`<div id="html_d697e1d32146fedb22b53b0cd7773833" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. JAWA TIMUR<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 18980<br>             <b>Jumlah Siswa Mengulang:</b> 4694<br>             <b>Jumlah Siswa Putus Sekolah:</b> 3327<br>             <b>Jumlah Siswa:</b> 2530849<br>         </div>         </div>`)[0];
+                popup_75d18b598fb44f14353ac60eb82fc8f7.setContent(html_d697e1d32146fedb22b53b0cd7773833);
+            
+        
+
+        marker_b15855fb246aed50fe868a22cb9b6fd5.bindPopup(popup_75d18b598fb44f14353ac60eb82fc8f7)
+        ;
+
+        
+    
+    
+            marker_b15855fb246aed50fe868a22cb9b6fd5.bindTooltip(
+                `<div>
+                     PROV. JAWA TIMUR
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b15855fb246aed50fe868a22cb9b6fd5.setIcon(icon_fe47d43305ad7adbff845e7b79c1b137);
+            
+    
+            var marker_08d76a523936e29e04cd074b90f29eb4 = L.marker(
+                [-6.12, 106.15],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_af5e00f6a95e51df3b3b3f99423f2371 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_89f8b5c9ad8a4ca19d2dd4c16dea7b07 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_76a0ae52026e852df28798432cd67252 = $(`<div id="html_76a0ae52026e852df28798432cd67252" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. BANTEN<br>             <b>Kelayakan Pendidikan:</b> <span style="color:red;">Buruk</span><br><br>             <b>Jumlah Sekolah:</b> 4610<br>             <b>Jumlah Siswa Mengulang:</b> 2551<br>             <b>Jumlah Siswa Putus Sekolah:</b> 1779<br>             <b>Jumlah Siswa:</b> 1203432<br>         </div>         </div>`)[0];
+                popup_89f8b5c9ad8a4ca19d2dd4c16dea7b07.setContent(html_76a0ae52026e852df28798432cd67252);
+            
+        
+
+        marker_08d76a523936e29e04cd074b90f29eb4.bindPopup(popup_89f8b5c9ad8a4ca19d2dd4c16dea7b07)
+        ;
+
+        
+    
+    
+            marker_08d76a523936e29e04cd074b90f29eb4.bindTooltip(
+                `<div>
+                     PROV. BANTEN
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_08d76a523936e29e04cd074b90f29eb4.setIcon(icon_af5e00f6a95e51df3b3b3f99423f2371);
+            
+    
+            var marker_4d7b562cfc25cdf6ee90a8b0bc46b6dd = L.marker(
+                [-8.6705, 115.2126],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_9acf08757b9adf504c3b709e40aaa1c6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_304c0a778c35bd499b5478036052463a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fec3c3c3140cd0092deda2faa27f970a = $(`<div id="html_fec3c3c3140cd0092deda2faa27f970a" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. BALI<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 2409<br>             <b>Jumlah Siswa Mengulang:</b> 183<br>             <b>Jumlah Siswa Putus Sekolah:</b> 179<br>             <b>Jumlah Siswa:</b> 383616<br>         </div>         </div>`)[0];
+                popup_304c0a778c35bd499b5478036052463a.setContent(html_fec3c3c3140cd0092deda2faa27f970a);
+            
+        
+
+        marker_4d7b562cfc25cdf6ee90a8b0bc46b6dd.bindPopup(popup_304c0a778c35bd499b5478036052463a)
+        ;
+
+        
+    
+    
+            marker_4d7b562cfc25cdf6ee90a8b0bc46b6dd.bindTooltip(
+                `<div>
+                     PROV. BALI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4d7b562cfc25cdf6ee90a8b0bc46b6dd.setIcon(icon_9acf08757b9adf504c3b709e40aaa1c6);
+            
+    
+            var marker_acddab755e08e8c551f6a389c4e9edb4 = L.marker(
+                [-8.5833, 116.1167],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_3fd55c44112d963c279ee9f809758eab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fefad1b65e0531e803c3c20a83f198f5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_16500312b276865874d72e7118c4ba00 = $(`<div id="html_16500312b276865874d72e7118c4ba00" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. NUSA TENGGARA BARAT<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 3330<br>             <b>Jumlah Siswa Mengulang:</b> 1501<br>             <b>Jumlah Siswa Putus Sekolah:</b> 1235<br>             <b>Jumlah Siswa:</b> 512620<br>         </div>         </div>`)[0];
+                popup_fefad1b65e0531e803c3c20a83f198f5.setContent(html_16500312b276865874d72e7118c4ba00);
+            
+        
+
+        marker_acddab755e08e8c551f6a389c4e9edb4.bindPopup(popup_fefad1b65e0531e803c3c20a83f198f5)
+        ;
+
+        
+    
+    
+            marker_acddab755e08e8c551f6a389c4e9edb4.bindTooltip(
+                `<div>
+                     PROV. NUSA TENGGARA BARAT
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_acddab755e08e8c551f6a389c4e9edb4.setIcon(icon_3fd55c44112d963c279ee9f809758eab);
+            
+    
+            var marker_8f45295bf21f28c7c9c57400d79b57f5 = L.marker(
+                [-10.1772, 123.607],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_26240f61fdb7d6c23408ddc5eea24c1d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f3761ebfc58f855baac09f6f7a6d9838 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_15ef64977bea9fa8efa0f3324892a87e = $(`<div id="html_15ef64977bea9fa8efa0f3324892a87e" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. NUSA TENGGARA TIMUR<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 5225<br>             <b>Jumlah Siswa Mengulang:</b> 8887<br>             <b>Jumlah Siswa Putus Sekolah:</b> 2771<br>             <b>Jumlah Siswa:</b> 663307<br>         </div>         </div>`)[0];
+                popup_f3761ebfc58f855baac09f6f7a6d9838.setContent(html_15ef64977bea9fa8efa0f3324892a87e);
+            
+        
+
+        marker_8f45295bf21f28c7c9c57400d79b57f5.bindPopup(popup_f3761ebfc58f855baac09f6f7a6d9838)
+        ;
+
+        
+    
+    
+            marker_8f45295bf21f28c7c9c57400d79b57f5.bindTooltip(
+                `<div>
+                     PROV. NUSA TENGGARA TIMUR
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8f45295bf21f28c7c9c57400d79b57f5.setIcon(icon_26240f61fdb7d6c23408ddc5eea24c1d);
+            
+    
+            var marker_a92bff7d08a76bf0eb10c7cdf1b57bcf = L.marker(
+                [-0.0225, 109.3303],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_8f94930f4c418f838c27295e98ab4a56 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_09b6df0bedd45bab9e5033ce4f6b8a6f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_744ca48cb1fea44042fc7f7a158dc43d = $(`<div id="html_744ca48cb1fea44042fc7f7a158dc43d" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. KALIMANTAN BARAT<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 4447<br>             <b>Jumlah Siswa Mengulang:</b> 9801<br>             <b>Jumlah Siswa Putus Sekolah:</b> 1324<br>             <b>Jumlah Siswa:</b> 563178<br>         </div>         </div>`)[0];
+                popup_09b6df0bedd45bab9e5033ce4f6b8a6f.setContent(html_744ca48cb1fea44042fc7f7a158dc43d);
+            
+        
+
+        marker_a92bff7d08a76bf0eb10c7cdf1b57bcf.bindPopup(popup_09b6df0bedd45bab9e5033ce4f6b8a6f)
+        ;
+
+        
+    
+    
+            marker_a92bff7d08a76bf0eb10c7cdf1b57bcf.bindTooltip(
+                `<div>
+                     PROV. KALIMANTAN BARAT
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a92bff7d08a76bf0eb10c7cdf1b57bcf.setIcon(icon_8f94930f4c418f838c27295e98ab4a56);
+            
+    
+            var marker_ec43a4df962ed06184be6a191024a368 = L.marker(
+                [-2.2096, 113.9167],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_2d1ce526d178931b1ad60c3ef71bf782 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d510c0e914809bb59efa5d6f761f9490 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_182c26cf275536ebcfd3ddd59ce7671b = $(`<div id="html_182c26cf275536ebcfd3ddd59ce7671b" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. KALIMANTAN TENGAH<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 2650<br>             <b>Jumlah Siswa Mengulang:</b> 2806<br>             <b>Jumlah Siswa Putus Sekolah:</b> 675<br>             <b>Jumlah Siswa:</b> 276421<br>         </div>         </div>`)[0];
+                popup_d510c0e914809bb59efa5d6f761f9490.setContent(html_182c26cf275536ebcfd3ddd59ce7671b);
+            
+        
+
+        marker_ec43a4df962ed06184be6a191024a368.bindPopup(popup_d510c0e914809bb59efa5d6f761f9490)
+        ;
+
+        
+    
+    
+            marker_ec43a4df962ed06184be6a191024a368.bindTooltip(
+                `<div>
+                     PROV. KALIMANTAN TENGAH
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ec43a4df962ed06184be6a191024a368.setIcon(icon_2d1ce526d178931b1ad60c3ef71bf782);
+            
+    
+            var marker_ac7186e70a8dfb6107d78917ba18155b = L.marker(
+                [-3.3194, 114.5908],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_959e86b83b3a916b484c81a9fe07b862 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_183cb8f43a054d868f40e9327921c487 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2fb7c0a85dad9d260097cfa5968285b5 = $(`<div id="html_2fb7c0a85dad9d260097cfa5968285b5" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. KALIMANTAN SELATAN<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 2920<br>             <b>Jumlah Siswa Mengulang:</b> 3201<br>             <b>Jumlah Siswa Putus Sekolah:</b> 532<br>             <b>Jumlah Siswa:</b> 353174<br>         </div>         </div>`)[0];
+                popup_183cb8f43a054d868f40e9327921c487.setContent(html_2fb7c0a85dad9d260097cfa5968285b5);
+            
+        
+
+        marker_ac7186e70a8dfb6107d78917ba18155b.bindPopup(popup_183cb8f43a054d868f40e9327921c487)
+        ;
+
+        
+    
+    
+            marker_ac7186e70a8dfb6107d78917ba18155b.bindTooltip(
+                `<div>
+                     PROV. KALIMANTAN SELATAN
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ac7186e70a8dfb6107d78917ba18155b.setIcon(icon_959e86b83b3a916b484c81a9fe07b862);
+            
+    
+            var marker_f62e9b69c4091ba07be4851e4327c1b4 = L.marker(
+                [0.5387, 116.4194],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_852ae082e5c2e5e2ff173dcf1cbe2bc8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_edbd429eac4ccab0d1195b51c4cedb38 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c102cf4bd1c55bf122b6c883775d6356 = $(`<div id="html_c102cf4bd1c55bf122b6c883775d6356" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. KALIMANTAN TIMUR<br>             <b>Kelayakan Pendidikan:</b> <span style="color:orange;">Sedang</span><br><br>             <b>Jumlah Sekolah:</b> 1929<br>             <b>Jumlah Siswa Mengulang:</b> 2063<br>             <b>Jumlah Siswa Putus Sekolah:</b> 669<br>             <b>Jumlah Siswa:</b> 419472<br>         </div>         </div>`)[0];
+                popup_edbd429eac4ccab0d1195b51c4cedb38.setContent(html_c102cf4bd1c55bf122b6c883775d6356);
+            
+        
+
+        marker_f62e9b69c4091ba07be4851e4327c1b4.bindPopup(popup_edbd429eac4ccab0d1195b51c4cedb38)
+        ;
+
+        
+    
+    
+            marker_f62e9b69c4091ba07be4851e4327c1b4.bindTooltip(
+                `<div>
+                     PROV. KALIMANTAN TIMUR
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f62e9b69c4091ba07be4851e4327c1b4.setIcon(icon_852ae082e5c2e5e2ff173dcf1cbe2bc8);
+            
+    
+            var marker_f31518b5c01d58ff851e82caeb5b03e5 = L.marker(
+                [2.8377, 117.3653],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_88aa35717abbde52a11a194f1be26001 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_042e2e8634c1023e446079eb29e0909f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c24eb2eea45eba7a85e76bbf6bda6a3e = $(`<div id="html_c24eb2eea45eba7a85e76bbf6bda6a3e" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. KALIMANTAN UTARA<br>             <b>Kelayakan Pendidikan:</b> <span style="color:red;">Buruk</span><br><br>             <b>Jumlah Sekolah:</b> 485<br>             <b>Jumlah Siswa Mengulang:</b> 364<br>             <b>Jumlah Siswa Putus Sekolah:</b> 188<br>             <b>Jumlah Siswa:</b> 79877<br>         </div>         </div>`)[0];
+                popup_042e2e8634c1023e446079eb29e0909f.setContent(html_c24eb2eea45eba7a85e76bbf6bda6a3e);
+            
+        
+
+        marker_f31518b5c01d58ff851e82caeb5b03e5.bindPopup(popup_042e2e8634c1023e446079eb29e0909f)
+        ;
+
+        
+    
+    
+            marker_f31518b5c01d58ff851e82caeb5b03e5.bindTooltip(
+                `<div>
+                     PROV. KALIMANTAN UTARA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f31518b5c01d58ff851e82caeb5b03e5.setIcon(icon_88aa35717abbde52a11a194f1be26001);
+            
+    
+            var marker_e70a6d4c63cb489c859973738311bd49 = L.marker(
+                [1.4748, 124.8421],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_d7298fb131176334552efa55a401d09e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ccf40b1d151ff8473c32c79ba1081147 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c12131cebdd86718927ac80c64844525 = $(`<div id="html_c12131cebdd86718927ac80c64844525" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. SULAWESI UTARA<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 2209<br>             <b>Jumlah Siswa Mengulang:</b> 728<br>             <b>Jumlah Siswa Putus Sekolah:</b> 435<br>             <b>Jumlah Siswa:</b> 218823<br>         </div>         </div>`)[0];
+                popup_ccf40b1d151ff8473c32c79ba1081147.setContent(html_c12131cebdd86718927ac80c64844525);
+            
+        
+
+        marker_e70a6d4c63cb489c859973738311bd49.bindPopup(popup_ccf40b1d151ff8473c32c79ba1081147)
+        ;
+
+        
+    
+    
+            marker_e70a6d4c63cb489c859973738311bd49.bindTooltip(
+                `<div>
+                     PROV. SULAWESI UTARA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e70a6d4c63cb489c859973738311bd49.setIcon(icon_d7298fb131176334552efa55a401d09e);
+            
+    
+            var marker_7412f4ba6de09a3facf6bbcaf3f67478 = L.marker(
+                [0.6999, 122.4467],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_03ca6514d502912b01445ad3c8e2db2a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c51d39d94af39bc4bbecd8bc59618d87 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d187edb800bb13cc645e12ba929555c5 = $(`<div id="html_d187edb800bb13cc645e12ba929555c5" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. GORONTALO<br>             <b>Kelayakan Pendidikan:</b> <span style="color:orange;">Sedang</span><br><br>             <b>Jumlah Sekolah:</b> 931<br>             <b>Jumlah Siswa Mengulang:</b> 1446<br>             <b>Jumlah Siswa Putus Sekolah:</b> 458<br>             <b>Jumlah Siswa:</b> 108058<br>         </div>         </div>`)[0];
+                popup_c51d39d94af39bc4bbecd8bc59618d87.setContent(html_d187edb800bb13cc645e12ba929555c5);
+            
+        
+
+        marker_7412f4ba6de09a3facf6bbcaf3f67478.bindPopup(popup_c51d39d94af39bc4bbecd8bc59618d87)
+        ;
+
+        
+    
+    
+            marker_7412f4ba6de09a3facf6bbcaf3f67478.bindTooltip(
+                `<div>
+                     PROV. GORONTALO
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7412f4ba6de09a3facf6bbcaf3f67478.setIcon(icon_03ca6514d502912b01445ad3c8e2db2a);
+            
+    
+            var marker_9c76234f37f0874dde5569ab3e092cff = L.marker(
+                [-0.8986, 119.8506],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_0e5f6d9edc38a0bc9bad7cb19d824352 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6c1eb52c19cb641dbd87d020c28d2fc4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b808d79381a3589ed751c3d6f0fad5d = $(`<div id="html_1b808d79381a3589ed751c3d6f0fad5d" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. SULAWESI TENGAH<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 2944<br>             <b>Jumlah Siswa Mengulang:</b> 3004<br>             <b>Jumlah Siswa Putus Sekolah:</b> 1033<br>             <b>Jumlah Siswa:</b> 312352<br>         </div>         </div>`)[0];
+                popup_6c1eb52c19cb641dbd87d020c28d2fc4.setContent(html_1b808d79381a3589ed751c3d6f0fad5d);
+            
+        
+
+        marker_9c76234f37f0874dde5569ab3e092cff.bindPopup(popup_6c1eb52c19cb641dbd87d020c28d2fc4)
+        ;
+
+        
+    
+    
+            marker_9c76234f37f0874dde5569ab3e092cff.bindTooltip(
+                `<div>
+                     PROV. SULAWESI TENGAH
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9c76234f37f0874dde5569ab3e092cff.setIcon(icon_0e5f6d9edc38a0bc9bad7cb19d824352);
+            
+    
+            var marker_9e143d324a6b0d5b37cf45077950e44b = L.marker(
+                [-2.492, 119.325],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_d3a841fd10cbd147b421fdd37b9b8e5e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b7108b140beb4090e65c2a275dbf98cf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_21d826f5b73c0b90ef0a0322361ef512 = $(`<div id="html_21d826f5b73c0b90ef0a0322361ef512" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. SULAWESI BARAT<br>             <b>Kelayakan Pendidikan:</b> <span style="color:orange;">Sedang</span><br><br>             <b>Jumlah Sekolah:</b> 1329<br>             <b>Jumlah Siswa Mengulang:</b> 1092<br>             <b>Jumlah Siswa Putus Sekolah:</b> 511<br>             <b>Jumlah Siswa:</b> 143300<br>         </div>         </div>`)[0];
+                popup_b7108b140beb4090e65c2a275dbf98cf.setContent(html_21d826f5b73c0b90ef0a0322361ef512);
+            
+        
+
+        marker_9e143d324a6b0d5b37cf45077950e44b.bindPopup(popup_b7108b140beb4090e65c2a275dbf98cf)
+        ;
+
+        
+    
+    
+            marker_9e143d324a6b0d5b37cf45077950e44b.bindTooltip(
+                `<div>
+                     PROV. SULAWESI BARAT
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9e143d324a6b0d5b37cf45077950e44b.setIcon(icon_d3a841fd10cbd147b421fdd37b9b8e5e);
+            
+    
+            var marker_bdf48ce531d77636fddedcdeffb32ac4 = L.marker(
+                [-5.1477, 119.4327],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_b2d8c0497fe70c41d2144f1e0d7ae672 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c4b3e56725f2d4cf34c45a4c15750a00 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97d09ef6c0a18d477ff69c50cfc2f61d = $(`<div id="html_97d09ef6c0a18d477ff69c50cfc2f61d" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. SULAWESI SELATAN<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 6434<br>             <b>Jumlah Siswa Mengulang:</b> 3300<br>             <b>Jumlah Siswa Putus Sekolah:</b> 1613<br>             <b>Jumlah Siswa:</b> 883153<br>         </div>         </div>`)[0];
+                popup_c4b3e56725f2d4cf34c45a4c15750a00.setContent(html_97d09ef6c0a18d477ff69c50cfc2f61d);
+            
+        
+
+        marker_bdf48ce531d77636fddedcdeffb32ac4.bindPopup(popup_c4b3e56725f2d4cf34c45a4c15750a00)
+        ;
+
+        
+    
+    
+            marker_bdf48ce531d77636fddedcdeffb32ac4.bindTooltip(
+                `<div>
+                     PROV. SULAWESI SELATAN
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bdf48ce531d77636fddedcdeffb32ac4.setIcon(icon_b2d8c0497fe70c41d2144f1e0d7ae672);
+            
+    
+            var marker_f5c910cab6665519c529f28520bcaa94 = L.marker(
+                [-3.9985, 122.5129],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_12d83851126ef81cfa6748b41f4ac561 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_82d7eefaa27f6b980136e452a8f25bac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_035b51453d10e1278a6a7ca02d5ae467 = $(`<div id="html_035b51453d10e1278a6a7ca02d5ae467" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. SULAWESI TENGGARA<br>             <b>Kelayakan Pendidikan:</b> <span style="color:green;">Baik</span><br><br>             <b>Jumlah Sekolah:</b> 2347<br>             <b>Jumlah Siswa Mengulang:</b> 1643<br>             <b>Jumlah Siswa Putus Sekolah:</b> 784<br>             <b>Jumlah Siswa:</b> 294170<br>         </div>         </div>`)[0];
+                popup_82d7eefaa27f6b980136e452a8f25bac.setContent(html_035b51453d10e1278a6a7ca02d5ae467);
+            
+        
+
+        marker_f5c910cab6665519c529f28520bcaa94.bindPopup(popup_82d7eefaa27f6b980136e452a8f25bac)
+        ;
+
+        
+    
+    
+            marker_f5c910cab6665519c529f28520bcaa94.bindTooltip(
+                `<div>
+                     PROV. SULAWESI TENGGARA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f5c910cab6665519c529f28520bcaa94.setIcon(icon_12d83851126ef81cfa6748b41f4ac561);
+            
+    
+            var marker_8db22f7761f2770246203656d5118050 = L.marker(
+                [-3.2385, 130.1453],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_9ceb68b2c10c49416ff59d13bea448f4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2522ef19cd6c99069c027483996bb23b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_51842bf28e276955aa008fdcc72dd599 = $(`<div id="html_51842bf28e276955aa008fdcc72dd599" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. MALUKU<br>             <b>Kelayakan Pendidikan:</b> <span style="color:orange;">Sedang</span><br><br>             <b>Jumlah Sekolah:</b> 1815<br>             <b>Jumlah Siswa Mengulang:</b> 1933<br>             <b>Jumlah Siswa Putus Sekolah:</b> 1076<br>             <b>Jumlah Siswa:</b> 206984<br>         </div>         </div>`)[0];
+                popup_2522ef19cd6c99069c027483996bb23b.setContent(html_51842bf28e276955aa008fdcc72dd599);
+            
+        
+
+        marker_8db22f7761f2770246203656d5118050.bindPopup(popup_2522ef19cd6c99069c027483996bb23b)
+        ;
+
+        
+    
+    
+            marker_8db22f7761f2770246203656d5118050.bindTooltip(
+                `<div>
+                     PROV. MALUKU
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8db22f7761f2770246203656d5118050.setIcon(icon_9ceb68b2c10c49416ff59d13bea448f4);
+            
+    
+            var marker_02a5d66bec83120d787aa0bb3fb813dc = L.marker(
+                [0.7907, 127.3846],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_da85c9b8d53c256431743b5823ae998e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e7fc6d622b1bed81726c6f4bf885fb6d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc4d08265d87ed2c53b11969ccfe8790 = $(`<div id="html_cc4d08265d87ed2c53b11969ccfe8790" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. MALUKU UTARA<br>             <b>Kelayakan Pendidikan:</b> <span style="color:orange;">Sedang</span><br><br>             <b>Jumlah Sekolah:</b> 1317<br>             <b>Jumlah Siswa Mengulang:</b> 1126<br>             <b>Jumlah Siswa Putus Sekolah:</b> 630<br>             <b>Jumlah Siswa:</b> 141138<br>         </div>         </div>`)[0];
+                popup_e7fc6d622b1bed81726c6f4bf885fb6d.setContent(html_cc4d08265d87ed2c53b11969ccfe8790);
+            
+        
+
+        marker_02a5d66bec83120d787aa0bb3fb813dc.bindPopup(popup_e7fc6d622b1bed81726c6f4bf885fb6d)
+        ;
+
+        
+    
+    
+            marker_02a5d66bec83120d787aa0bb3fb813dc.bindTooltip(
+                `<div>
+                     PROV. MALUKU UTARA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_02a5d66bec83120d787aa0bb3fb813dc.setIcon(icon_da85c9b8d53c256431743b5823ae998e);
+            
+    
+            var marker_5467cd79fd8c716adad35665ba953b5f = L.marker(
+                [-2.5337, 140.7181],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_37663bbe58e05d9ce165d4b80c553714 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fafc83ca4b7cdaf0036f8f9be5a37e55 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d273f80d44ef47373d51f5e0eaa70923 = $(`<div id="html_d273f80d44ef47373d51f5e0eaa70923" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. PAPUA<br>             <b>Kelayakan Pendidikan:</b> <span style="color:orange;">Sedang</span><br><br>             <b>Jumlah Sekolah:</b> 831<br>             <b>Jumlah Siswa Mengulang:</b> 1605<br>             <b>Jumlah Siswa Putus Sekolah:</b> 651<br>             <b>Jumlah Siswa:</b> 116836<br>         </div>         </div>`)[0];
+                popup_fafc83ca4b7cdaf0036f8f9be5a37e55.setContent(html_d273f80d44ef47373d51f5e0eaa70923);
+            
+        
+
+        marker_5467cd79fd8c716adad35665ba953b5f.bindPopup(popup_fafc83ca4b7cdaf0036f8f9be5a37e55)
+        ;
+
+        
+    
+    
+            marker_5467cd79fd8c716adad35665ba953b5f.bindTooltip(
+                `<div>
+                     PROV. PAPUA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5467cd79fd8c716adad35665ba953b5f.setIcon(icon_37663bbe58e05d9ce165d4b80c553714);
+            
+    
+            var marker_d47caa808dbac98119b08ea89c8e1782 = L.marker(
+                [-0.8615, 134.062],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_f8bde11883269943b21d78cc74c33988 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3d00737eed711979b18df8d456650f60 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eb4f2d7493874d2416fb39ccb53c4d9b = $(`<div id="html_eb4f2d7493874d2416fb39ccb53c4d9b" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. PAPUA BARAT<br>             <b>Kelayakan Pendidikan:</b> <span style="color:red;">Buruk</span><br><br>             <b>Jumlah Sekolah:</b> 569<br>             <b>Jumlah Siswa Mengulang:</b> 2049<br>             <b>Jumlah Siswa Putus Sekolah:</b> 474<br>             <b>Jumlah Siswa:</b> 71737<br>         </div>         </div>`)[0];
+                popup_3d00737eed711979b18df8d456650f60.setContent(html_eb4f2d7493874d2416fb39ccb53c4d9b);
+            
+        
+
+        marker_d47caa808dbac98119b08ea89c8e1782.bindPopup(popup_3d00737eed711979b18df8d456650f60)
+        ;
+
+        
+    
+    
+            marker_d47caa808dbac98119b08ea89c8e1782.bindTooltip(
+                `<div>
+                     PROV. PAPUA BARAT
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d47caa808dbac98119b08ea89c8e1782.setIcon(icon_f8bde11883269943b21d78cc74c33988);
+            
+    
+            var marker_ae149c21d94c36ed522033a7bd613310 = L.marker(
+                [-0.8762, 131.2558],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_5775318c605f05e051ed873cf86f2691 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_93e86032bd7a776915ea17853aec47e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ffba55eb39a8fe3e3e4c05690a08bfcb = $(`<div id="html_ffba55eb39a8fe3e3e4c05690a08bfcb" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. PAPUA BARAT DAYA<br>             <b>Kelayakan Pendidikan:</b> <span style="color:red;">Buruk</span><br><br>             <b>Jumlah Sekolah:</b> 547<br>             <b>Jumlah Siswa Mengulang:</b> 1347<br>             <b>Jumlah Siswa Putus Sekolah:</b> 334<br>             <b>Jumlah Siswa:</b> 60227<br>         </div>         </div>`)[0];
+                popup_93e86032bd7a776915ea17853aec47e1.setContent(html_ffba55eb39a8fe3e3e4c05690a08bfcb);
+            
+        
+
+        marker_ae149c21d94c36ed522033a7bd613310.bindPopup(popup_93e86032bd7a776915ea17853aec47e1)
+        ;
+
+        
+    
+    
+            marker_ae149c21d94c36ed522033a7bd613310.bindTooltip(
+                `<div>
+                     PROV. PAPUA BARAT DAYA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ae149c21d94c36ed522033a7bd613310.setIcon(icon_5775318c605f05e051ed873cf86f2691);
+            
+    
+            var marker_e67bc8ad56bb66a00f6394ac1387cd0c = L.marker(
+                [-3.3294, 135.505],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_54c7346138c31c837fbd995e81989525 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f14433f31ba1b0863f9be03ab6e8ef69 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fb59a4d9db45d8349c372ed83364522d = $(`<div id="html_fb59a4d9db45d8349c372ed83364522d" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. PAPUA TENGAH<br>             <b>Kelayakan Pendidikan:</b> <span style="color:red;">Buruk</span><br><br>             <b>Jumlah Sekolah:</b> 553<br>             <b>Jumlah Siswa Mengulang:</b> 3741<br>             <b>Jumlah Siswa Putus Sekolah:</b> 1106<br>             <b>Jumlah Siswa:</b> 143052<br>         </div>         </div>`)[0];
+                popup_f14433f31ba1b0863f9be03ab6e8ef69.setContent(html_fb59a4d9db45d8349c372ed83364522d);
+            
+        
+
+        marker_e67bc8ad56bb66a00f6394ac1387cd0c.bindPopup(popup_f14433f31ba1b0863f9be03ab6e8ef69)
+        ;
+
+        
+    
+    
+            marker_e67bc8ad56bb66a00f6394ac1387cd0c.bindTooltip(
+                `<div>
+                     PROV. PAPUA TENGAH
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e67bc8ad56bb66a00f6394ac1387cd0c.setIcon(icon_54c7346138c31c837fbd995e81989525);
+            
+    
+            var marker_bc3405967d0bf9653b049b9cdab6c49a = L.marker(
+                [-8.4932, 140.4018],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_a68eb228d19463908c1285858791d22a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0c74a18d76f124ddd407b9f5a91b9f00 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af9adca5fa45e52fdd6136524efd7cc7 = $(`<div id="html_af9adca5fa45e52fdd6136524efd7cc7" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. PAPUA SELATAN<br>             <b>Kelayakan Pendidikan:</b> <span style="color:red;">Buruk</span><br><br>             <b>Jumlah Sekolah:</b> 606<br>             <b>Jumlah Siswa Mengulang:</b> 5003<br>             <b>Jumlah Siswa Putus Sekolah:</b> 936<br>             <b>Jumlah Siswa:</b> 94976<br>         </div>         </div>`)[0];
+                popup_0c74a18d76f124ddd407b9f5a91b9f00.setContent(html_af9adca5fa45e52fdd6136524efd7cc7);
+            
+        
+
+        marker_bc3405967d0bf9653b049b9cdab6c49a.bindPopup(popup_0c74a18d76f124ddd407b9f5a91b9f00)
+        ;
+
+        
+    
+    
+            marker_bc3405967d0bf9653b049b9cdab6c49a.bindTooltip(
+                `<div>
+                     PROV. PAPUA SELATAN
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bc3405967d0bf9653b049b9cdab6c49a.setIcon(icon_a68eb228d19463908c1285858791d22a);
+            
+    
+            var marker_dc8c74d13180a90f126c3343d2cc8436 = L.marker(
+                [-4.2699, 138.0804],
+                {
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+        
+    
+            var icon_5ed90334388eaf4fd80204ce1559a9ea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "school",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bde77c13642f1faafac1e8bd03742413 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a87f5120cca17a49f155e3c048986ad4 = $(`<div id="html_a87f5120cca17a49f155e3c048986ad4" style="width: 100.0%; height: 100.0%;">         <div style="font-size: 14px; line-height: 1.6;">             <b>Provinsi:</b> PROV. PAPUA PEGUNUNGAN<br>             <b>Kelayakan Pendidikan:</b> <span style="color:red;">Buruk</span><br><br>             <b>Jumlah Sekolah:</b> 665<br>             <b>Jumlah Siswa Mengulang:</b> 3978<br>             <b>Jumlah Siswa Putus Sekolah:</b> 928<br>             <b>Jumlah Siswa:</b> 140165<br>         </div>         </div>`)[0];
+                popup_bde77c13642f1faafac1e8bd03742413.setContent(html_a87f5120cca17a49f155e3c048986ad4);
+            
+        
+
+        marker_dc8c74d13180a90f126c3343d2cc8436.bindPopup(popup_bde77c13642f1faafac1e8bd03742413)
+        ;
+
+        
+    
+    
+            marker_dc8c74d13180a90f126c3343d2cc8436.bindTooltip(
+                `<div>
+                     PROV. PAPUA PEGUNUNGAN
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dc8c74d13180a90f126c3343d2cc8436.setIcon(icon_5ed90334388eaf4fd80204ce1559a9ea);
+            
+    
+            var measure_control_e0ff622e32a90df0d06b5fef7b883893 = new L.Control.Measure(
+                {
+  "position": "topright",
+  "primaryLengthUnit": "kilometers",
+  "secondaryLengthUnit": "meters",
+  "primaryAreaUnit": "sqmeters",
+  "secondaryAreaUnit": "acres",
+});
+            map_d2b9617deade274ba880b930d1730ad4.addControl(measure_control_e0ff622e32a90df0d06b5fef7b883893);
+
+            // Workaround for using this plugin with Leaflet>=1.8.0
+            // https://github.com/ljagis/leaflet-measure/issues/171
+            L.Control.Measure.include({
+                _setCaptureMarkerIcon: function () {
+                    // disable autopan
+                    this._captureMarker.options.autoPanOnFocus = false;
+                    // default function
+                    this._captureMarker.setIcon(
+                        L.divIcon({
+                            iconSize: this._map.getSize().multiplyBy(2)
+                        })
+                    );
+                },
+            });
+
+        
+    
+            var layer_control_b37b9b2b41f5e535038a67ca7e75fc35_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_5215a101442b342a2cc78cfe00caa4aa,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_b37b9b2b41f5e535038a67ca7e75fc35 = L.control.layers(
+                layer_control_b37b9b2b41f5e535038a67ca7e75fc35_layers.base_layers,
+                layer_control_b37b9b2b41f5e535038a67ca7e75fc35_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_d2b9617deade274ba880b930d1730ad4);
+
+        
+</script>
+</html>
